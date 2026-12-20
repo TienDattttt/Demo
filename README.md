@@ -13,5 +13,3 @@ Video giới thiệu và minh họa hoạt động của phiên bản Web.
 ## 2. 📱 Demo Mobile
 
 Video minh họa hoạt động của phiên bản Mobile, được lưu trực tiếp trong repository này.
-
-**[▶ Xem video demo Mobile](./demo-mobile.mp4)**
